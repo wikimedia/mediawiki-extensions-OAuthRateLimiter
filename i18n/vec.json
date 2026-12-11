@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"oauthratelimiter-desc": "El estende l’estension OAuth par includar atributi ratelimit inte el JWT"
+}
